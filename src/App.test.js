@@ -15,6 +15,8 @@ test("zeigt die zwei veröffentlichten Käufe und nicht Grundlage", () => {
   });
 
   expect(screen.queryByRole("link", { name: "Grundlage kaufen" })).not.toBeInTheDocument();
+  expect(screen.queryByText(/drei Kauf/i)).not.toBeInTheDocument();
+  expect(screen.getByText(/Die zwei Kauf-Links führen zu den bestehenden Gumroad-Seiten/)).toBeInTheDocument();
   expect(document.body.innerHTML).not.toContain("jrwsew");
   expect(screen.queryByText(/learn react/i)).not.toBeInTheDocument();
   expect(screen.queryByText(/John Doe|Jane Smith|Alex Johnson/)).not.toBeInTheDocument();

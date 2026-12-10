@@ -6,7 +6,7 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer-container">
         <div className="footer-bottom">
-          <p>© 2024. Die drei Kauf-Links führen zu den bestehenden Gumroad-Seiten.</p>
+          <p>© 2024. Die zwei Kauf-Links führen zu den bestehenden Gumroad-Seiten.</p>
         </div>
       </div>
     </footer>
