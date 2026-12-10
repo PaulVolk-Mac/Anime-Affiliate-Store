@@ -1,19 +1,21 @@
-import React from 'react';
-import AffiliateProduct from './AffiliateProduct';
+import React from "react";
+import ProductCard from "./ProductCard";
+import realProducts from "../products";
 
-const ProductGrid = () => {
-    const affiliateLinks = [
-        'https://www.amazon.de/dp/B08N5WRWNW?tag=deintag-21',
-        'https://www.amazon.de/dp/B09XYZ1234?tag=deintag-21',
-    ];
-
-    return (
-        <div className="product-grid">
-            {affiliateLinks.map((link, index) => (
-                <AffiliateProduct key={index} affiliateLink={link} />
-            ))}
-        </div>
-    );
+const ProductGrid = ({ products = realProducts }) => {
+  return (
+    <div className="product-grid" id="products">
+      {products.map((product) => (
+        <ProductCard
+          key={product.id}
+          name={product.name}
+          description={product.description}
+          price={product.price}
+          url={product.url}
+        />
+      ))}
+    </div>
+  );
 };
 
 export default ProductGrid;

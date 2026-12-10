@@ -1,14 +1,15 @@
 import React from "react";
 import "../styles/ProductCard.css";
 
-const ProductCard = ({ image, name, description, price }) => {
+const ProductCard = ({ name, description, price, url }) => {
   return (
     <div className="product-card">
-      <img src={image} alt={name} className="product-image" />
       <h3>{name}</h3>
       <p>{description}</p>
-      <p className="product-price">{price}€</p>
-      <button className="product-button">Zum Produkt</button>
+      <p className="product-price">{price}</p>
+      <a className="product-button" href={url}>
+        {name} kaufen
+      </a>
     </div>
   );
 };
