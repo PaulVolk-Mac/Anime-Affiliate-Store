@@ -1,13 +1,5 @@
 const products = [
   {
-    id: "grundlage",
-    name: "Grundlage",
-    description:
-      "Standard-PDF: 8 Wochen, 3 Trainingstage, für den Einstieg ins Krafttraining, ohne Anpassung an deine Angaben.",
-    price: "29 Euro",
-    url: "https://volkster45.gumroad.com/l/jrwsew",
-  },
-  {
     id: "wordcaps-2",
     name: "WordCaps 2",
     description:

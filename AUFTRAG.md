@@ -45,6 +45,10 @@ Preise nur so, wie sie auf den bestehenden Seiten stehen. Keine weiteren Produkt
 
 Die gebaute Startseite enthält die drei Gumroad-URLs, die Preise 29 Euro, 16,49 US-Dollar und 14,99 Euro, und keinen der Namen John Doe, Jane Smith oder Alex Johnson. Es gibt keine Stern-Icons und keine Kundenstimmen.
 
+## Stand nach AUFTRAG FIX
+
+Gumroad führt `https://volkster45.gumroad.com/l/jrwsew` als nicht veröffentlicht. Die Startseite zeigt Grundlage deshalb nicht als Kauf und enthält diesen Pfad nicht. Sichtbar bleiben WordCaps 2 (`ofhrrc`, 16,49 US-Dollar) und das Coach Kit (`daqeao`, 14,99 Euro). Keine neuen Produkte, keine neuen Preise.
+
 ## Testbefehl
 
 ```bash
